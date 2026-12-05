@@ -1,3 +1,13 @@
+> **Visão geral do projeto:** projeto acadêmico de Ciência da Computação voltado à análise e modelagem de dados para apoiar a gestão de um salão de beleza. A documentação contempla levantamento de requisitos, processos de negócio, regras, modelagem de banco de dados e implementação SQL.
+>
+> **Principais competências aplicadas:** análise de requisitos, modelagem conceitual e lógica, normalização, chaves primárias e estrangeiras, integridade referencial, SQL, consultas com JOIN, relatórios gerenciais e documentação técnica.
+>
+> **Tecnologias e ferramentas:** MySQL, SQL e brModelo, conforme os artefatos descritos neste repositório.
+>
+> **Importante:** este repositório contém documentação de entregas acadêmicas e registra explicitamente limitações e pendências dos diagramas. Consulte as seções abaixo para conhecer o escopo, as decisões e os arquivos do projeto.
+>
+> ---
+>
 # Entrega 2 — Modelo Lógico, Implementação SQL e Apresentação Final
 
 ## Sistema de gestão de informações — Salão dos Primos
